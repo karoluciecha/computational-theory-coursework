@@ -84,11 +84,12 @@ The implementation is based on the following sources:
 8. NumPy, [`numpy.reshape`](https://numpy.org/doc/stable/reference/generated/numpy.reshape.html). Cuts a list of words into rows of blocks.
 9. NumPy, [`ndarray.tobytes`](https://numpy.org/doc/stable/reference/generated/numpy.ndarray.tobytes.html). Turns an array of words back into bytes.
 10. NumPy, [`numpy.invert`](https://numpy.org/doc/stable/reference/generated/numpy.invert.html). Bitwise NOT (`~`), which flips exactly 32 bits of a `uint32`.
+11. NumPy, [`numpy.right_shift`](https://numpy.org/doc/stable/reference/generated/numpy.right_shift.html) and [`numpy.left_shift`](https://numpy.org/doc/stable/reference/generated/numpy.left_shift.html). The `>>` and `<<` shifts used to build the 32-bit rotation `ROTR`.
 
 ### Python and text encoding
 
-11. Python Software Foundation, [`bytes` objects](https://docs.python.org/3/library/stdtypes.html#bytes-objects), [`str.encode`](https://docs.python.org/3/library/stdtypes.html#str.encode), [`int.from_bytes`](https://docs.python.org/3/library/stdtypes.html#int.from_bytes) and [`int.to_bytes`](https://docs.python.org/3/library/stdtypes.html#int.to_bytes). How text becomes bytes, and how integers and bytes convert in either direction.
-12. Python Software Foundation, [Bitwise operations on integer types](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types). The `&`, `|`, `^` and `~` operators used by `Ch` and `Maj`.
+12. Python Software Foundation, [`bytes` objects](https://docs.python.org/3/library/stdtypes.html#bytes-objects), [`str.encode`](https://docs.python.org/3/library/stdtypes.html#str.encode), [`int.from_bytes`](https://docs.python.org/3/library/stdtypes.html#int.from_bytes) and [`int.to_bytes`](https://docs.python.org/3/library/stdtypes.html#int.to_bytes). How text becomes bytes, and how integers and bytes convert in either direction.
+13. Python Software Foundation, [Bitwise operations on integer types](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types). The `&`, `|`, `^`, `~`, `>>` and `<<` operators used by `Ch`, `Maj` and `ROTR`.
 
 ## Progress Tracking
 
