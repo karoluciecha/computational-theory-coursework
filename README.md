@@ -84,7 +84,7 @@ The implementation is based on the following sources:
 8. NumPy, [`numpy.reshape`](https://numpy.org/doc/stable/reference/generated/numpy.reshape.html). Cuts a list of words into rows of blocks.
 9. NumPy, [`ndarray.tobytes`](https://numpy.org/doc/stable/reference/generated/numpy.ndarray.tobytes.html). Turns an array of words back into bytes.
 10. NumPy, [`numpy.invert`](https://numpy.org/doc/stable/reference/generated/numpy.invert.html). Bitwise NOT (`~`), which flips exactly 32 bits of a `uint32`.
-11. NumPy, [`numpy.right_shift`](https://numpy.org/doc/stable/reference/generated/numpy.right_shift.html) and [`numpy.left_shift`](https://numpy.org/doc/stable/reference/generated/numpy.left_shift.html). The `>>` and `<<` shifts used to build the 32-bit rotation `ROTR`.
+11. NumPy, [`numpy.right_shift`](https://numpy.org/doc/stable/reference/generated/numpy.right_shift.html) and [`numpy.left_shift`](https://numpy.org/doc/stable/reference/generated/numpy.left_shift.html). The `>>` and `<<` shifts used to build the 32-bit rotation `ROTR`, and the shift $\mathrm{SHR}$ in the lowercase sigma functions.
 
 ### Python and text encoding
 
