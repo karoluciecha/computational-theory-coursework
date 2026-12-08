@@ -90,6 +90,13 @@ The implementation is based on the following sources:
 
 12. Python Software Foundation, [`bytes` objects](https://docs.python.org/3/library/stdtypes.html#bytes-objects), [`str.encode`](https://docs.python.org/3/library/stdtypes.html#str.encode), [`int.from_bytes`](https://docs.python.org/3/library/stdtypes.html#int.from_bytes) and [`int.to_bytes`](https://docs.python.org/3/library/stdtypes.html#int.to_bytes). How text becomes bytes, and how integers and bytes convert in either direction.
 13. Python Software Foundation, [Bitwise operations on integer types](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types). The `&`, `|`, `^`, `~`, `>>` and `<<` operators used by `Ch`, `Maj` and `ROTR`.
+14. Python Software Foundation, [Numeric types](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex). The `%` (remainder) operator used to test whether a number divides another exactly.
+
+### Prime numbers
+
+15. OEIS Foundation, [A000040: The prime numbers](https://oeis.org/A000040). The reference list of primes used to check `primes(n)`, including that the 64th prime is 311.
+16. Wikipedia, [Prime number](https://en.wikipedia.org/wiki/Prime_number) and [Trial division](https://en.wikipedia.org/wiki/Trial_division). The definition of a prime, and the method `primes(n)` uses to find them.
+17. Wikipedia, [Nothing-up-my-sleeve number](https://en.wikipedia.org/wiki/Nothing-up-my-sleeve_number). Why SHA-2 builds its constants from prime numbers.
 
 ## Progress Tracking
 
