@@ -16,7 +16,7 @@ The packages listed in [`requirements.txt`](requirements.txt) provide the requir
 
 Clone the repository and move into its directory:
 ```bash
-git clone https://github.com/karoluciecha/c-college-coursework.git
+git clone https://github.com/karoluciecha/computational-theory-coursework.git
 cd computational-theory-coursework
 ```
 
@@ -46,7 +46,7 @@ which python
 
 Start Jupyter Notebook:
 ```bash
-jupyter notebook `problems.ipynb`
+jupyter notebook problems.ipynb
 ```
 
 Run the notebook from top to bottom.
@@ -56,10 +56,11 @@ The notebook should be run with a restarted kernel to ensure that all cells exec
 ## Repository Structure
 ```text
 .
-├── `AGENTS.md`
-├── `problems.ipynb`
-├── `README.md`
-└── `requirements.txt`
+├── .gitignore
+├── AGENTS.md
+├── problems.ipynb
+├── README.md
+└── requirements.txt
 ```
 
 ## References
@@ -68,7 +69,7 @@ The implementation is based on the following sources:
 
 ### Standard
 
-1. NIST, [FIPS PUB 180-4: Secure Hash Standard (SHS)](https://doi.org/10.6028/NIST.FIPS.180-4), August 2015. The specification of SHA-256: words, padding, constants and the compression function. A copy is included as `NIST.FIPS.180-4.pdf`.
+1. NIST, [FIPS PUB 180-4: Secure Hash Standard (SHS)](https://doi.org/10.6028/NIST.FIPS.180-4), August 2015. The specification of SHA-256: words, padding, constants and the compression function.
 
 ### Test values
 
