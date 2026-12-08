@@ -98,6 +98,12 @@ The implementation is based on the following sources:
 16. Wikipedia, [Prime number](https://en.wikipedia.org/wiki/Prime_number) and [Trial division](https://en.wikipedia.org/wiki/Trial_division). The definition of a prime, and the method `primes(n)` uses to find them.
 17. Wikipedia, [Nothing-up-my-sleeve number](https://en.wikipedia.org/wiki/Nothing-up-my-sleeve_number). Why SHA-2 builds its constants from prime numbers.
 
+### Round constants and precision
+
+18. NumPy, [`numpy.cbrt`](https://numpy.org/doc/stable/reference/generated/numpy.cbrt.html), [`numpy.floor`](https://numpy.org/doc/stable/reference/generated/numpy.floor.html) and [`ndarray.astype`](https://numpy.org/doc/stable/reference/generated/numpy.ndarray.astype.html). Cube roots, fractional parts and the conversion to `uint32` used to generate the round constants.
+19. Python Software Foundation, [Floating-point arithmetic: issues and limitations](https://docs.python.org/3/tutorial/floatingpoint.html). Why decimal numbers are stored as close approximations.
+20. Wikipedia, [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format). The 53 bits of precision in a `float64`.
+
 ## Progress Tracking
 
 GitHub Issues are used to track the progress of Problems 1 - 6. Each issue records the relevant work, tests, explanations, and completion status for that problem.
