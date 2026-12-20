@@ -105,6 +105,10 @@ The implementation is based on the following sources:
 19. Python Software Foundation, [Floating-point arithmetic: issues and limitations](https://docs.python.org/3/tutorial/floatingpoint.html). Why decimal numbers are stored as close approximations.
 20. Wikipedia, [Double-precision floating-point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format). The 53 bits of precision in a `float64`.
 
+### Block parsing
+
+21. Python Software Foundation, [Generators](https://docs.python.org/3/tutorial/classes.html#generators). Functions that use `yield` to hand back results one at a time, as `block_parse(msg)` does with message blocks.
+
 ## Progress Tracking
 
 GitHub Issues are used to track the progress of Problems 1 - 6. Each issue records the relevant work, tests, explanations, and completion status for that problem.
