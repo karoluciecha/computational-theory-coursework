@@ -109,6 +109,10 @@ The implementation is based on the following sources:
 
 21. Python Software Foundation, [Generators](https://docs.python.org/3/tutorial/classes.html#generators). Functions that use `yield` to hand back results one at a time, as `block_parse(msg)` does with message blocks.
 
+### Compression function
+
+22. Python Software Foundation, [`zip`](https://docs.python.org/3/library/functions.html#zip). Pairs up two sequences item by item, as `add_to_hash(H, state)` does with the hash value and the working variables.
+
 ## Progress Tracking
 
 GitHub Issues are used to track the progress of Problems 1 - 6. Each issue records the relevant work, tests, explanations, and completion status for that problem.
