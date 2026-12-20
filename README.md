@@ -73,7 +73,7 @@ The implementation is based on the following sources:
 
 ### Test values
 
-2. NIST, [SHA-256 example](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256.pdf). A worked example for the message `"abc"`, including its padded block.
+2. NIST, [SHA-256 example](https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/SHA256.pdf). Worked examples for the one-block message `"abc"` and a two-block message, listing the padded blocks, the working variables after every round, and the hash values.
 
 ### NumPy
 
