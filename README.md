@@ -113,6 +113,11 @@ The implementation is based on the following sources:
 
 22. Python Software Foundation, [`zip`](https://docs.python.org/3/library/functions.html#zip). Pairs up two sequences item by item, as `add_to_hash(H, state)` does with the hash value and the working variables.
 
+### Complete SHA-256
+
+23. NumPy, [`numpy.sqrt`](https://numpy.org/doc/stable/reference/generated/numpy.sqrt.html). Square roots, used to rebuild the initial hash value $H^{(0)}$ from the first 8 primes.
+24. Python Software Foundation, [`enumerate`](https://docs.python.org/3/library/functions.html#enumerate) and [`set`](https://docs.python.org/3/library/stdtypes.html#set). Counting the blocks as `sha256` processes them, and checking that different messages give different hashes.
+
 ## Progress Tracking
 
 GitHub Issues are used to track the progress of Problems 1 - 6. Each issue records the relevant work, tests, explanations, and completion status for that problem.
