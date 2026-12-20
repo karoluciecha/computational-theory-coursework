@@ -118,6 +118,11 @@ The implementation is based on the following sources:
 23. NumPy, [`numpy.sqrt`](https://numpy.org/doc/stable/reference/generated/numpy.sqrt.html). Square roots, used to rebuild the initial hash value $H^{(0)}$ from the first 8 primes.
 24. Python Software Foundation, [`enumerate`](https://docs.python.org/3/library/functions.html#enumerate) and [`set`](https://docs.python.org/3/library/stdtypes.html#set). Counting the blocks as `sha256` processes them, and checking that different messages give different hashes.
 
+### Verification
+
+25. Python Software Foundation, [`hashlib`](https://docs.python.org/3/library/hashlib.html). Python's own SHA-256, used to check `sha256(msg)` on every test message.
+26. Python Software Foundation, [`time.perf_counter`](https://docs.python.org/3/library/time.html#time.perf_counter). Measures how long the tests take.
+
 ## Progress Tracking
 
 GitHub Issues are used to track the progress of Problems 1 - 6. Each issue records the relevant work, tests, explanations, and completion status for that problem.
